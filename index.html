@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="collections.html">Подборки</a>
+</nav>
+
+<h1>Добро пожаловать!</h1>
+<p>На нашем сайте вы найдете каталог товаров и интересные подборки.</p>
+<div class="card">
+    <h2>Популярные товары</h2>
+    <p>Посмотрите самые востребованные товары из нашего каталога.</p>
+</div>
+
+<h1 id="title">Привет!</h1>
+
+<button onclick="changeTitle()">Нажми меня</button>
+
+</body>
+
+<script>
+function changeTitle() {
+ document.getElementById('title').textContent = 'Ты нажал кнопку!';
+ Документ.getElementById('title').стиль.цвет = 'red';
+}
+</script>
+</html>

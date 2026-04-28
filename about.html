@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>О нас</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Главная</a>
+    <a href="about.html">О нас</a>
+    <a href="catalog.html">Каталог</a>
+    <a href="collections.html">Подборки</a>
+</nav>
+
+<h1>О нас</h1>
+<p>Мы создаём удобный сайт с каталогом товаров и подборками для быстрого выбора.</p>
+
+<img src="photo.jpg" alt="Фото команды" width="200">
+
+<h2>5 фактов о нашем сайте</h2>
+
+<ul>
+    <li>Удобный каталог товаров</li>
+    <li>Регулярные подборки лучших предложений</li>
+    <li>Простой и понятный интерфейс</li>
+    <li>Быстрый доступ к нужной информации</li>
+    <li>Постоянное обновление контента</li>
+</ul>
+
+<h2>Контакты</h2>
+
+<input type="text" id="name" placeholder="Введи своё имя">
+<button onclick="checkForm()">Отправить</button>
+
+<p id="message"></p>
+
+<<script>
+function checkForm() {
+    let value = document.getElementById('name').value;
+    let message = document.getElementById('message');
+
+    if (value === '') {
+        message.textContent = 'Введите имя!';
+        message.style.color = 'red'; // улучшение
+    } else {
+        message.textContent = 'Спасибо, ' + value + '!';
+        message.style.color = 'green'; // улучшение
+    }
+}
+</script>
+
+</body>
+</html>
